@@ -1,6 +1,7 @@
 # Hi, I'm Vincent 👋
 
 Software developer focused on building reliable, scalable, and user-friendly digital products. I enjoy turning ideas into working solutions using Python, Django, C, C++, Java, and modern web technologies.
+View my portfolio here 👉 https://v1n1ex.github.io/V1n1eX/viniex-crt-portfolio-v2/ 
 
 ## About Me
 
