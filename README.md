@@ -11,12 +11,6 @@ Software developer focused on building reliable, scalable, and user-friendly dig
 
 ## Featured Projects
 
-### 🛡️ Viniex Defender
-Cybersecurity-focused desktop security application for intelligent threat detection and protection.
-
-- Tech: C++ • Qt Framework • .NET • Windows Development
-- Repository: https://github.com/V1n1eX/Viniex-Defender
-
 ### 🔍 Phishing Website Detection System
 Machine learning-based phishing detection project focused on identifying malicious websites through URL analysis.
 
@@ -41,12 +35,6 @@ Decision-tree-based project demonstrating how machine learning can be used to id
 - Tech: Python • Decision Trees
 - Repository: https://github.com/V1n1eX/Fake-Online-Transaction-Detection-Using-Decision-Trees
 
-### 🎨 Ckayz Designs
-A website project for a graphic designer brand.
-
-- Tech: CSS
-- Repository: https://github.com/V1n1eX/ckayzdesigns
-
 ### 📡 The Last Signal
 A speculative web experience imagining a future where the internet has collapsed and only one site remains.
 
@@ -57,7 +45,6 @@ A speculative web experience imagining a future where the internet has collapsed
 Personalized mini landing page platform for managing digital profiles.
 
 - Tech: Django • Python • HTML • CSS • JavaScript
-- Repository: https://github.com/V1n1eX/toLinks
 
 ## Tech Stack
 
