@@ -4,10 +4,9 @@ A retro CRT / CLI-inspired portfolio built with HTML, CSS and Vanilla JavaScript
 
 ## Deployment
 
-The repository's GitHub Actions workflow publishes this folder to
-https://v1n1ex.github.io/. In the repository's **Settings → Pages**, set the
-build and deployment source to **GitHub Actions**. Future changes to this
-portfolio deploy automatically.
+This folder is published by the repository's GitHub Pages site at
+https://v1n1ex.github.io/V1n1eX/viniex-crt-portfolio-v2/. Changes pushed to
+the `main` branch are published automatically.
 
 ## Terminal commands
 `help`, `whoami`, `about`, `projects`, `stack`, `experience`, `contact`, `github`, `linkedin`, `facebook`, `instagram`, `filesystem`, `cv`, `simulate`, `date`, `clear`.
