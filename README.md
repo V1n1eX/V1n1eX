@@ -15,7 +15,7 @@ Software developer focused on building reliable, scalable, and user-friendly dig
 Machine learning-based phishing detection project focused on identifying malicious websites through URL analysis.
 
 - Tech: Python • Machine Learning • Scikit-learn • Django
-- Repository: https://github.com/V1n1eX/phishing-website-detector
+- Repository: https://github.com/V1n1eX/phishing-website-detector2.git
 
 ### ☁️ Cloud Notes Application
 Secure cloud note management platform with authentication, organization, search, and sharing features.
